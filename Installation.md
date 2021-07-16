@@ -7,7 +7,7 @@ If you run into errors, please try those hints:
 sudo apt-get install python3-dev gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-websocket-api --upgrade
+python3 -m pip install unicorn-binance-rest-api --upgrade
 ```
 
 ### For yum (CentOS, RHEL...):
@@ -15,7 +15,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 sudo yum install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-websocket-api --upgrade
+python3 -m pip install unicorn-binance-rest-api --upgrade
 ```
 
 ### For dnf (Fedora...):
@@ -23,7 +23,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 sudo dnf install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-websocket-api --upgrade
+python3 -m pip install unicorn-binance-rest-api --upgrade
 ```
 
 ### For zypper (openSUSE...):
@@ -31,7 +31,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 sudo zypper in python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-websocket-api --upgrade
+python3 -m pip install unicorn-binance-rest-api --upgrade
 ```
 
 ### For apt-cyg (Cygwin...):
@@ -39,7 +39,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 apt-cyg install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-websocket-api --upgrade
+python3 -m pip install unicorn-binance-rest-api --upgrade
 ```
 
 ### For brew (macOS):
@@ -47,7 +47,7 @@ Do https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/wiki/ss
 ```
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-websocket-api --upgrade
+python3 -m pip install unicorn-binance-rest-api --upgrade
 ```
 
 ## WINDOWS
@@ -55,5 +55,5 @@ Install "Build Tools for Visual Studio": https://visualstudio.microsoft.com/down
 ```
 py -m pip install setuptools --upgrade
 py -m pip install wheel --upgrade
-py -m pip install unicorn-binance-websocket-api --upgrade
+py -m pip install unicorn-binance-rest-api --upgrade
 ```
