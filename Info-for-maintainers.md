@@ -3,7 +3,7 @@ Conda-Forge feedstock: https://github.com/conda-forge/unicorn-binance-rest-api-f
 
 ## Create and distribute releases
 ### Prerequisite
-- Linux with Python > 3.7
+- Linux with Python > 3.6
 
 ### Packageing
 1. Update Version in Changelog, Sphinx `config.py` and Manager
