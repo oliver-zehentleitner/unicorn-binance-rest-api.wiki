@@ -1,6 +1,3 @@
-## URLs
-Conda-Forge feedstock: https://github.com/conda-forge/unicorn-binance-rest-api-feedstock
-
 ## Create and distribute releases
 ### Prerequisite
 - Linux with Python > 3.6
